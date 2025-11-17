@@ -1,0 +1,228 @@
+{
+  "resources": {
+    "Graos": {
+      "name": "Grãos",
+      "amount": 924.3231262285394,
+      "capacity": 1000000000.0,
+      "base_rate": 0.0
+    },
+    "Minerio": {
+      "name": "Minério",
+      "amount": 86.51365599999569,
+      "capacity": 1000000000.0,
+      "base_rate": 0.0
+    },
+    "Madeira": {
+      "name": "Madeira",
+      "amount": 6.458330000000687,
+      "capacity": 1000000000.0,
+      "base_rate": 0.0
+    },
+    "Moedas": {
+      "name": "Moedas",
+      "amount": 6168.896418816186,
+      "capacity": 1000000000.0,
+      "base_rate": 0.0
+    },
+    "Artefato": {
+      "name": "Artefato",
+      "amount": 0,
+      "capacity": 1000000000.0,
+      "base_rate": 0.0
+    },
+    "Gemas": {
+      "name": "Gemas",
+      "amount": 20,
+      "capacity": 1000000000.0,
+      "base_rate": 0.0
+    },
+    "Energia": {
+      "name": "Energia",
+      "amount": 59.4958271370259,
+      "capacity": 1000000000.0,
+      "base_rate": 0.0
+    },
+    "Populacao": {
+      "name": "População",
+      "amount": 2.5199999999999996,
+      "capacity": 1000000000.0,
+      "base_rate": 0.0
+    }
+  },
+  "sectors": {
+    "Fazenda": {
+      "name": "Fazenda",
+      "level": 21,
+      "base_output": {
+        "Graos": 1.2
+      },
+      "upgrade_cost": {},
+      "output_multiplier": 0.5040000000000001,
+      "event_multiplier": 1.0080000000000002,
+      "active": false,
+      "activation_cost": {
+        "Moedas": 80
+      }
+    },
+    "Mina": {
+      "name": "Mina",
+      "level": 14,
+      "base_output": {
+        "Minerio": 0.8
+      },
+      "upgrade_cost": {},
+      "output_multiplier": 0.5040000000000001,
+      "event_multiplier": 1.0080000000000002,
+      "active": false,
+      "activation_cost": {
+        "Moedas": 120
+      }
+    },
+    "Serra": {
+      "name": "Serra",
+      "level": 14,
+      "base_output": {
+        "Madeira": 1.0
+      },
+      "upgrade_cost": {},
+      "output_multiplier": 0.5040000000000001,
+      "event_multiplier": 1.0080000000000002,
+      "active": false,
+      "activation_cost": {
+        "Moedas": 100
+      }
+    },
+    "MinaGemas": {
+      "name": "Mina de Gemas",
+      "level": 13,
+      "base_output": {
+        "Gemas": 0.3
+      },
+      "upgrade_cost": {},
+      "output_multiplier": 1.0080000000000002,
+      "event_multiplier": 1.0080000000000002,
+      "active": false,
+      "activation_cost": {
+        "Moedas": 300,
+        "Minerio": 150
+      }
+    },
+    "Usina": {
+      "name": "Usina",
+      "level": 12,
+      "base_output": {
+        "Energia": 1.7249999999999999
+      },
+      "upgrade_cost": {},
+      "output_multiplier": 1.0080000000000002,
+      "event_multiplier": 1.0080000000000002,
+      "active": true,
+      "activation_cost": {
+        "Moedas": 400,
+        "Madeira": 120
+      }
+    },
+    "Vila": {
+      "name": "Vila",
+      "level": 11,
+      "base_output": {
+        "Populacao": 0.5
+      },
+      "upgrade_cost": {},
+      "output_multiplier": 1.0080000000000002,
+      "event_multiplier": 1.0080000000000002,
+      "active": true,
+      "activation_cost": {
+        "Moedas": 250,
+        "Madeira": 100
+      }
+    }
+  },
+  "upgrades": {
+    "ImpulsoProd": {
+      "key": "ImpulsoProd",
+      "name": "Impulso de Produção",
+      "description": "Multiplica a produção geral",
+      "level": 0,
+      "max_level": 10,
+      "cost_curve": {
+        "Moedas": 120
+      },
+      "effect_multiplier": 1.15
+    },
+    "Eficiencia": {
+      "key": "Eficiencia",
+      "name": "Eficiência",
+      "description": "Bônus cumulativo pequeno",
+      "level": 0,
+      "max_level": 10,
+      "cost_curve": {
+        "Moedas": 180
+      },
+      "effect_multiplier": 1.15
+    }
+  },
+  "recipes": {
+    "ArtefatoBasico": {
+      "key": "ArtefatoBasico",
+      "inputs": {
+        "Graos": 60,
+        "Madeira": 12
+      },
+      "outputs": {
+        "Artefato": 1
+      },
+      "time_sec": 10.0,
+      "progress": 0.0,
+      "active": false
+    }
+  },
+  "achievements": {
+    "ach_graos_1k": {
+      "key": "ach_graos_1k",
+      "name": "Colha 1000 Grãos",
+      "condition": {
+        "Graos": 1000
+      },
+      "unlocked": true
+    },
+    "ach_tempo_5m": {
+      "key": "ach_tempo_5m",
+      "name": "Jogue por 5 minutos",
+      "condition": {
+        "play_time_sec": 300
+      },
+      "unlocked": true
+    }
+  },
+  "missions": {
+    "diaria_graos": {
+      "key": "diaria_graos",
+      "description": "Alcance 500 Grãos hoje",
+      "target": {
+        "Graos": 500
+      },
+      "progress_cache": {},
+      "completed": true,
+      "daily": true,
+      "last_reset_day": 20409
+    },
+    "diaria_minerio": {
+      "key": "diaria_minerio",
+      "description": "Alcance 300 Minério hoje",
+      "target": {
+        "Minerio": 300
+      },
+      "progress_cache": {},
+      "completed": false,
+      "daily": true,
+      "last_reset_day": 20409
+    }
+  },
+  "profile": {
+    "play_time_sec": 3234.1450000003097,
+    "total_clicks": 3148,
+    "start_time": 1763353832.8270023,
+    "prestige_count": 0
+  }
+}
